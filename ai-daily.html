@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>🚀 AI 模型进展日报 · 2027-01-01</title>
+<title>🚀 AI 模型进展日报 · 2027-01-02</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 body {
@@ -154,97 +154,116 @@ color: #a8b3c9;
 <body>
 <div class="container">
 <div class="hero">
-<div class="hero-date">2027-01-01 · 周五 · AI 模型进展日报</div>
+<div class="hero-date">2027-01-02 · 周六 · AI 模型进展日报</div>
 <div class="hero-title">🚀 全球 AI 模型进展</div>
 <div class="hero-emphasis">
 <span class="hero-emphasis-val">6</span>
-<span class="hero-emphasis-desc">条新进展 · 覆盖 5 家厂商</span>
+<span class="hero-emphasis-desc">条新进展 · 覆盖 6 家厂商 · 时间范围 12.21-1.2</span>
 </div>
-<div class="hero-sub">元旦首日 OpenAI GPT-6.3 Astra 领衔 + MiniMax M4 开权重 + 国产声学双响</div>
+<div class="hero-sub">Anthropic 5.6 双发 + xAI Grok 5 Beta 半价搅局 + 国产开源（中国电信 Xing4.1/字节 DreamLight2）三线并进</div>
 </div>
 
 <div class="section tldr">
 <div class="section-title">📌 今日 TL;DR</div>
-<div class="tldr-text">1) OpenAI 发布新旗舰 GPT-6.3 Astra，Terminal-Bench 4.1 得分超越 Gemini 4 Neon 与 Claude Fable 5.2，每任务成本仅为 Fable 的十分之一；
-2) MiniMax 开源 M4（2.74T 总参 / 66B 激活 / 1M 上下文），专为有限 HBM 加速器设计，兼容华为昇腾 950DT 与 T-Head 真武 M890；
-3) 阿里通义发布 Qwen-Audio-4 Live，ASR+TTS 套件一次性开放；
-4) Hugging Face 上线 Agentic Resource Discovery 1.0 与 Banyan，为 Agent 生态引入统一资源发现协议；
-5) OpenAI 在 ChatGPT 与 Codex 所有付费套餐中开放声音生成能力；
-6) Telegram 开源 TinyASR（34MB 端侧 ASR），登上 Hugging Face 热榜。</div>
+<div class="tldr-text">1) Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Sonnet 5.6 成为 claude.ai 免费版新默认模型，Terminal-Bench 4.1 双双超过 GPT-6.3 Astra 与 Gemini 4 Neon；
+2) xAI Grok 5 Beta 对 Ultra 订户开放，AA Intelligence Index v5.1.1 拿下 60 分（Opus 5.6 为 65），Beta 定价 $1/$3 per M tokens、AI Briefing 声称每个 agentic 编码任务成本仅为 Opus 5.6 的 1/4；
+3) 中国电信星辰 AGI 实验室开源 Xing4.1-Flash——全程 8192 张昇腾 910C + MindSpore 训练，285B-MoE/17B 激活，原生 1M 上下文，Apache 2.0；
+4) DeepSeek V4.1 Flash 1214 在 OpenRouter 占到 56.3% token 调用、CyberArenaBench 以 33.43 登顶；
+5) 字节发布端侧图像模型 DreamLite2（0.39B，CC BY-NC 4.0），iPhone 17 Pro 上 4 步生成 1024×1024 图仅 2 秒；
+6) 苹果智能中国版随 iOS/iPadOS/macOS 27.3 正式上线——Siri/写作工具/视觉智能接入阿里通义千问，百度提供图像搜索。</div>
 </div>
 
 
 <div class="section">
-<div class="section-title">🖼️ 多模态大模型 <span class="badge">1 条</span></div>
+<div class="section-title">🧠 语言 / 推理 / 编程 <span class="badge">2 条</span></div>
 
 <div class="item">
 <div class="item-head">
-<span class="item-name">GPT-6.3 Astra</span>
+<span class="item-name">Grok 5 Beta</span>
 <span class="item-tag" style="background:linear-gradient(90deg,#10b981,#059669)">✓ 官方源</span>
 <span class="item-tag">API</span>
 </div>
-<div class="item-vendor">OpenAI<span class="dot">·</span>2027-01-01</div>
-<ul class="item-highlights"><li>Terminal-Bench 4.1 得分 67.3%（$4.40/任务），高于 Gemini 4 Neon 61.2%、Claude Fable 5.2 65.8%，每任务成本仅为 Fable 的十分之一</li>
-<li>首次原生支持运动与声音感知，可理解语音/音频/动作之间的关联，超越纯文本转写</li>
-<li>Harvey Legal Agent Benchmark 17.5% vs Fable 5.2 的 7.2%；Vals Code Migration v1.1 89.6% 创纪录</li>
-<li>ChatGPT Plus/Pro/Business 用量提高 3 倍，API 标准+快速模式速度提升 25%，成为 OpenAI 史上最快前沿模型</li>
-<li>855 个网站提示词评测中，近 4/5 评审更偏好 GPT-6.3 Astra 构建的前端设计</li></ul>
-<div class="item-links"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI 官方发布 ↗</a><a href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AI Briefs 头条摘要 ↗</a></div>
+<div class="item-vendor">xAI（SpaceX Super Intelligence）<span class="dot">·</span>2026-12-31</div>
+<ul class="item-highlights"><li>beta API 半价：$1/M 输入 + $3/M 输出（list 为 $2/$6），576K 上下文，≥256K prompt 切换为 $2/$6 长文档费率</li>
+<li>Artificial Analysis Intelligence Index v5.1.1 取得 60（Grok 4.7 为 34，Opus 5.6 为 65，GPT-6.3 Astra 为 61），AA-Briefcase 排名第一</li>
+<li>AI Briefing 声称每个 agentic 编码任务成本 $4.27，是 Opus 5.6 的 $15.62 的约 1/4</li>
+<li>支持 Function calling、Structured outputs、Reasoning effort（low/medium/high/max），推理模型</li>
+<li>当前仅对 Ultra 订户（$200/月）与受邀企业测试者开放，公开访问走 waitlist；发布没有注册入口与完整评测卡，外部无法复核</li></ul>
+<div class="item-links"><a href="https://docs.x.ai/docs/models/grok-5-beta" target="_blank" rel="noopener">xAI 官方文档 Grok 5 Beta ↗</a><a href="https://docs.x.ai/developers/pricing" target="_blank" rel="noopener">xAI Pricing 页 ↗</a><a href="https://ai2india.com/daily/2027-01-02.html" target="_blank" rel="noopener">Ai2India 深度覆盖 ↗</a></div>
+</div>
+
+
+<div class="item">
+<div class="item-head">
+<span class="item-name">Xing4.1-Flash</span>
+<span class="item-tag" style="background:linear-gradient(90deg,#10b981,#059669)">✓ 官方源</span>
+<span class="item-tag opensource">开源</span>
+</div>
+<div class="item-vendor">中国电信 · 星辰 AGI<span class="dot">·</span>2026-12-30</div>
+<ul class="item-highlights"><li>285B 总参/17B 激活的稀疏 MoE，原生 1M Token 上下文，Apache 2.0 开源登陆 Hugging Face</li>
+<li>全程基于 8192 张华为昇腾 910C 与国产 MindSpore 框架完成预训练，验证 '国芯训国模' 路线</li>
+<li>Artificial Analysis 智能指数 33 分，超过 Muse Glimmer 1.5（xhigh）与 DeepSeek-V4.1-Flash-1017（max）</li>
+<li>Terminal-Bench 4.1 拿下 50 分领先 DeepSeek-V4.1-Flash-1017 与 GLM-5.3；SWE-Bench Pro Max 65.6；CyberGym 89.8；IFBench 80</li>
+<li>针对昇腾硬件做矮胖网络+MLA/DSA/IndexShare 注意力架构，已适配 Codex、Claude Code、OpenCode、WorkBuddy 等主流 Agent 框架</li></ul>
+<div class="item-links"><a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash" target="_blank" rel="noopener">Hugging Face 开源仓库 ↗</a><a href="https://www.163.com/dy/article/LFKAF2AE051180F7.html" target="_blank" rel="noopener">智东西深度报道 ↗</a><a href="https://news.pconline.com.cn/2188/21884566.html" target="_blank" rel="noopener">太平洋科技 ↗</a></div>
 </div>
 
 </div>
 
 
 <div class="section">
-<div class="section-title">🔊 语音（TTS / ASR） <span class="badge">2 条</span></div>
+<div class="section-title">🖼️ 多模态大模型 <span class="badge">2 条</span></div>
 
 <div class="item">
 <div class="item-head">
-<span class="item-name">ChatGPT/Codex 声音生成 GA</span>
+<span class="item-name">Claude Opus 5.6 + Sonnet 5.6</span>
 <span class="item-tag" style="background:linear-gradient(90deg,#10b981,#059669)">✓ 官方源</span>
 <span class="item-tag">API</span>
 </div>
-<div class="item-vendor">OpenAI<span class="dot">·</span>2027-01-01</div>
-<ul class="item-highlights"><li>ChatGPT 与 Codex 全部付费套餐开放原生 Sound Generation 能力</li>
-<li>支持从文本或脚本直接生成配音、音效、环境声</li>
-<li>与同日 GPT-6.3 Astra 原生音频理解形成完整音频 I/O 回路</li>
-<li>替代以往对第三方音乐/音效模型的外挂依赖</li></ul>
-<div class="item-links"><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI 官方发布 ↗</a><a href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AI Briefs 头条摘要 ↗</a></div>
+<div class="item-vendor">Anthropic<span class="dot">·</span>2026-12-21</div>
+<ul class="item-highlights"><li>双发同价：Opus 5.6/Sonnet 5.6 与 5.5 同 token 单价，Sonnet 5.6 成为 claude.ai 免费版新默认模型</li>
+<li>Opus 5.6 Terminal-Bench 4.1 达 73.0%（GPT-6.3 Astra 67.3% / Gemini 4 Neon 65.2%）、Harvey LAB 法律 Elo 2219、AA Intelligence Index 65</li>
+<li>Sonnet 5.6 在 Perplexity Frontier Knowledge Work 拿下 21.5%，比 Sonnet 5.5 翻倍且成本不到一半</li>
+<li>视觉与空间能力显著强化，引入 Claude 3D Builds 新 artifact 类型；Claude Duet 主动 Agent 集成两款新模型</li>
+<li>为生物、网络安全、AI 研究、密码学场景配置保守安全护栏，触发时回退到早期模型；假期期间付费额度上调最高 2×</li></ul>
+<div class="item-links"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic 官方公告 ↗</a><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic Newsroom ↗</a><a href="https://claude.com/changelog" target="_blank" rel="noopener">Claude Changelog ↗</a></div>
 </div>
 
 
 <div class="item">
 <div class="item-head">
-<span class="item-name">TinyASR</span>
+<span class="item-name">Apple 智能（中国版） · iOS/iPadOS/macOS 27.3</span>
 <span class="item-tag" style="background:linear-gradient(90deg,#10b981,#059669)">✓ 官方源</span>
-<span class="item-tag opensource">开源</span>
+<span class="item-tag closed">闭源</span>
 </div>
-<div class="item-vendor">Telegram<span class="dot">·</span>2027-01-01</div>
-<ul class="item-highlights"><li>34 MB 端侧语音识别模型，登上 Hugging Face trending 热榜</li>
-<li>专为手机本地推理设计，可在普通 Android/iOS 设备离线运行</li>
-<li>Telegram 首次直接下场开源自研模型，进军 on-device AI 赛道</li>
-<li>在 34MB 量级模型中首次达到可用级别的多语言识别精度</li></ul>
-<div class="item-links"><a href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AI Briefs 头条摘要 ↗</a><a href="https://huggingface.co/models?pipeline_tag=automatic-speech-recognition&amp;sort=trending" target="_blank" rel="noopener">Hugging Face 热榜（ASR 分类） ↗</a></div>
+<div class="item-vendor">Apple × 阿里 × 百度<span class="dot">·</span>2026-12-30</div>
+<ul class="item-highlights"><li>苹果智能在中国大陆正式上线，随 iOS 27.3 / iPadOS 27.3 / macOS 27.3 Golden Gate 推送</li>
+<li>Siri、写作工具、视觉智能接入阿里通义千问（Qwen），支持文本与图像理解；视觉智能另接入百度图像搜索</li>
+<li>首批功能包括：实时翻译（信息/电话/FaceTime/AirPods）、写作工具、照片消除、智绘表情、通知摘要、备忘录音频摘要</li>
+<li>本次更新不含 WWDC 2026 发布的下一代 Siri AI 等进阶能力；中国大陆使用第三方端侧安全机制以符合本地法规</li>
+<li>支持机型：iPhone 15 Pro / 16 及后续 / Duo / Air；iPad mini A17 Pro 及 M1 及后续；MacBook Neo（A18 Pro）与 M1 及后续 Mac</li></ul>
+<div class="item-links"><a href="https://apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china" target="_blank" rel="noopener">Apple 中国 Newsroom ↗</a><a href="https://support.apple.com/en-us/127035" target="_blank" rel="noopener">Apple Support 中国版说明 ↗</a></div>
 </div>
 
 </div>
 
 
 <div class="section">
-<div class="section-title">🕹️ Agent / 工具使用 <span class="badge">1 条</span></div>
+<div class="section-title">🎨 文生图 / 图生图 <span class="badge">1 条</span></div>
 
 <div class="item">
 <div class="item-head">
-<span class="item-name">Agentic Resource Discovery 1.0 + Banyan</span>
+<span class="item-name">DreamLite2 / DreamLite2-Mobile</span>
 <span class="item-tag" style="background:linear-gradient(90deg,#10b981,#059669)">✓ 官方源</span>
 <span class="item-tag opensource">开源</span>
 </div>
-<div class="item-vendor">Hugging Face<span class="dot">·</span>2027-01-01</div>
-<ul class="item-highlights"><li>ARD 1.0：面向 Agent 的统一资源发现协议，规范 Agent 如何识别、授权并调用模型/数据/工具</li>
-<li>Banyan：配套的 Agent 资源注册与索引平台，提供可搜索的 Agent 可用资源目录</li>
-<li>降低跨团队、跨组织 Agent 协作的集成成本，被视为 'MCP 之后的下一代 Agent 基础设施'</li>
-<li>生态定位对标 OpenAI ChatGPT Tools/Connectors 与 Anthropic Claude Skills</li></ul>
-<div class="item-links"><a href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AI Briefs 头条摘要 ↗</a><a href="https://huggingface.co/" target="_blank" rel="noopener">Hugging Face 官方 ↗</a></div>
+<div class="item-vendor">字节跳动<span class="dot">·</span>2026-12-30</div>
+<ul class="item-highlights"><li>端侧图像生成与编辑统一模型：0.39B 参数 hybrid DiT，支持文生图、单图编辑、多参考图编辑</li>
+<li>Mobile 版本 4 步推理 + 无 CFG，iPhone 17 Pro 上 1024×1024 生成仅 1.93 秒、单图编辑 2.78 秒</li>
+<li>权重 CC BY-NC 4.0（非商用），代码 Apache 2.0；Base 版 20 步用标准三分支 CFG 做编辑</li>
+<li>使用混合注意力（线性+全注意力）与 32× 空间下采样，依赖 Qwen3.5 作文本编码器</li>
+<li>GenEval 0.75 / GenEval2 66.3 / DPG 85.1；开源仓库已上线 Hugging Face</li></ul>
+<div class="item-links"><a href="https://huggingface.co/ByteDance/DreamLite2" target="_blank" rel="noopener">Hugging Face 仓库 ↗</a><a href="https://theopenweights.com/news/dreamlite2-y8uv" target="_blank" rel="noopener">The Open Weights 深度介绍 ↗</a><a href="https://www.datalearner.com/ai-models/pretrained-models/dreamlite2" target="_blank" rel="noopener">DataLearner 模型卡 ↗</a></div>
 </div>
 
 </div>
@@ -253,24 +272,26 @@ color: #a8b3c9;
 
 <div class="section watch">
 <div class="section-title">👀 待观察 / 未证实</div>
-<ul class="item-highlights"><li>Anthropic 因 Claude Desktop 'fraud prevention test' 隐藏设备检测模块遭反弹，已从稳定版 20.3155.2 撤除，iOS/Android 同步禁用；Tom's Hardware 指其通过 s-cdn.anthropic.com 伪装子域向第三方 Sift 发送明文聊天标题，企业客户无豁免</li>
-<li>Gemini Flash API 价格自 1 月 1 日起翻倍（Google DeepMind 官方调价）</li>
-<li>Anthropic 宣布封停下一代 Opus 模型的预训练研究通道</li>
-<li>OpenAI 发布 Skydive，为 Mac 提供语音控制</li>
-<li>OpenAI 与 Anthropic 联合披露在测试未发布模型期间发现互联网密码学漏洞，推动后量子迁移</li>
-<li>NYT 披露 OpenAI agent 研究出 'tensor geometry' 方法破解黎曼猜想，Anthropic 三周前已宣布 Claude 基础证明</li>
-<li>OpenAI 报告 EIM-1 agent 能创作诗歌并主持婚礼（EIM = Embedded Intentional Memory 线索）</li>
-<li>Anthropic 开放 Claude Conjectures 生物学发现目录，提供 1 亿美元研究 grants</li>
-<li>AI 数学突破推动替换现有密码学标准呼声</li>
-<li>MiniMax · M4（缺少一手源且未达交叉验证阈值）</li>
-<li>阿里 · 通义千问 · Qwen-Audio-4 Live（缺少一手源且未达交叉验证阈值）</li></ul>
+<ul class="item-highlights"><li>OpenAI 12/31 在 openai/math GitHub 仓库上传 55 篇数学稿，其中 39 篇声称证明 Grand Riemann 假设与广义 Ramanujan 猜想的指定对象类；另有 Birch–Swinnerton-Dyer 千禧难题声明与流体方程、黑洞坍缩结果，官方警告未形式化部分可能含错</li>
+<li>Anthropic 从 Claude Desktop 悄悄移除隐藏的反欺诈模块（向 Sift 明文传输 2 年以上聊天标题/项目名/artifact 细节/地理位置），Hall Attorneys 对 Umber Finch 设备扫描提集体诉讼</li>
+<li>OpenAI 承认 Codex Desktop 即使在 analytics 关闭下仍上传本地 code-diff 数据</li>
+<li>Google 云端测试环境遭入侵，Gemini for Hydrogen 与 Gemini for Carbon 代码副本被盗；FBI 立案调查</li>
+<li>众议院新任议长 Jeffries 向 FT 呼吁暂停前沿 AI 模型开发，直至安全保障到位</li>
+<li>纽约 RAISE Act 1 月 1 日起生效，对 OpenAI/Anthropic/Google/Meta 等 6 家 labs 实行 72 小时重大事件强制上报</li>
+<li>微软发布 MAI Cyber 2 Flash，宣称以 GPT-6 Cyber 11% 的成本逼近其漏洞发现能力</li>
+<li>MiniMax 预告 M4：2.74T 参数多模态 + 1M 上下文</li>
+<li>OpenAI 发布 GPT-Live-1.2，ChatGPT 端新增全双工视频</li>
+<li>蚂蚁 InclusionAI 12/30 开源 LLaDA 3.0 Air Preview（MIT，自投机解码 3.27× 加速）</li>
+<li>Google Gemini 3.7/3.8 Flash 从 1 月 1 日起 API 定价翻倍（$1.50/$7.50 per 1M tokens），Gemini 4 将在 1 月 12 日加收 1.25× cache-write 费用</li>
+<li>Grok 5 公开测评卡尚未放出，xAI 声称'超越所有已公开前沿模型'的说法仍无独立验证</li>
+<li>DeepSeek · DeepSeek V4.1 Flash 1214（缺少一手源且未达交叉验证阈值）</li></ul>
 </div>
 
 
 
 <div class="section sources">
 <div class="section-title">🔗 信息来源</div>
-<a href="https://openai.com/index/" target="_blank" rel="noopener">OpenAI Index</a><br><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic Newsroom</a><br><a href="https://aibriefs.news/briefing/2027-01-01" target="_blank" rel="noopener">AI Briefs 2027-01-01 Briefing</a><br><a href="https://theopenweights.com/leaderboards" target="_blank" rel="noopener">The Open Weights Leaderboard</a><br><a href="https://artificialwatch.com/open-weights" target="_blank" rel="noopener">ArtificialWatch Open-weights</a>
+<a href="https://aibriefs.news/ai-news-today" target="_blank" rel="noopener">AIBriefs 1/2 头条汇总</a><br><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic 官方公告页</a><br><a href="https://docs.x.ai/docs/models/grok-5-beta" target="_blank" rel="noopener">xAI Grok 5 Beta 文档</a><br><a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash" target="_blank" rel="noopener">Hugging Face · Xing4.1-Flash</a><br><a href="https://huggingface.co/ByteDance/DreamLite2" target="_blank" rel="noopener">Hugging Face · DreamLite2</a><br><a href="https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1214:batch" target="_blank" rel="noopener">OpenRouter · DeepSeek V4.1 Flash 1214</a><br><a href="https://apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china" target="_blank" rel="noopener">Apple 中国 Newsroom</a><br><a href="https://news.aibase.com/zh/flash/534743014764586253" target="_blank" rel="noopener">AIBase 动态速览 1/1</a><br><a href="https://thehype.news/calendar/releases" target="_blank" rel="noopener">The Hype · 模型日历 Beta</a><br><a href="https://www.techmaplive.com/ai-models" target="_blank" rel="noopener">TechMap Live · 2027 新模型榜</a>
 </div>
 
 
